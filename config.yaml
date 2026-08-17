@@ -1,0 +1,22 @@
+llm:
+  provider: gemini          # gemini | anthropic | openai | stub
+  gemini_model: gemini-2.0-flash
+  anthropic_model: claude-sonnet-4-5
+  openai_model: gpt-4o-mini
+
+agent:
+  max_steps: 8              # hard cap on LLM turns per run — the loop can never run away
+  schema_retries: 2         # re-prompts with the validation error before failing
+
+tools:
+  throttle_seconds: 3.0     # arXiv etiquette: <= 1 request / 3s (cache hits skip the wait)
+  cache_ttl_hours: 24       # cache keyed by query + day
+
+ui:
+  daily_run_cap: 10         # public "Run now" abuse guard (counts runs per day)
+
+# weekly cron digest topics (python main.py --run-cron iterates these)
+digest_topics:
+  - retrieval-augmented generation
+  - LLM agents and tool use
+  - small language models

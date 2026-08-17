@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ArXiv Query: search_query=all:retrieval-augmented generation</title>
+  <id>http://arxiv.org/api/abc123</id>
+  <updated>2026-08-10T00:00:00-04:00</updated>
+  <entry>
+    <id>http://arxiv.org/abs/2401.12345v2</id>
+    <updated>2026-08-01T00:00:00-04:00</updated>
+    <published>2026-07-15T00:00:00-04:00</published>
+    <title>Self-RAG: Learning to Retrieve and Generate\n Through Self-Reflection</title>
+    <summary>
+      This paper introduces  Self-RAG,  a framework that retrieves on demand
+      and reflects on its own generations using special reflection tokens.
+      Experiments across six tasks show improvements in factuality and citation
+      accuracy compared to standard RAG baselines.
+    </summary>
+    <author><name>Nayan Asai</name></author>
+    <author><name>Akari Aito</name></author>
+    <author><name>Zachary Zhe</name></author>
+    <author><name>Yida Yu</name></author>
+    <author><name>Weii Wang</name></author>
+    <author><name>Nan Nia</name></author>
+    <author><name>Tianjian Tan</name></author>
+    <author><name>Ishan Iyer</name></author>
+    <author><name>Rei Rao</name></author>
+    <link href="http://arxiv.org/abs/2401.12345v2" rel="alternate" type="application/atom+xml"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.99999v1</id>
+    <updated>2026-08-05T00:00:00-04:00</updated>
+    <published>2026-08-04T00:00:00-04:00</published>
+    <title>Chunking Strategies for Dense Retrieval: An Empirical Study</title>
+    <summary>We compare heading-aware, fixed-window, and sentence-overlap chunking across five corpora and three embedders, finding heading-aware chunking consistently improves retrieval precision for long documents.</summary>
+    <author><name>Devi Das</name></author>
+    <author><name>Rahul Roy</name></author>
+    <link href="http://arxiv.org/abs/2501.99999v1" rel="alternate" type="application/atom+xml"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/cs/0501001v1</id>
+    <updated>2026-08-08T00:00:00-04:00</updated>
+    <published>2026-08-07T00:00:00-04:00</published>
+    <title>Old-Style Identifiers Still Exist</title>
+    <summary>A legacy-format paper used to exercise old-style arXiv id parsing.</summary>
+    <author><name>Solo Author</name></author>
+    <link href="http://arxiv.org/abs/cs/0501001v1" rel="alternate" type="application/atom+xml"/>
+  </entry>
+</feed>

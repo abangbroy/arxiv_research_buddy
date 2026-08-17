@@ -1,0 +1,72 @@
+{
+  "topic": "retrieval-augmented generation",
+  "date": "2026-08-17",
+  "papers": [
+    {
+      "id": "2506.06962v3",
+      "title": "AR-RAG: Autoregressive Retrieval Augmentation for Image Generation",
+      "authors": [
+        "Jingyuan Qi",
+        "Zhiyang Xu",
+        "Qifan Wang",
+        "Lifu Huang"
+      ],
+      "tldr": "We introduce Autoregressive Retrieval Augmentation (AR-RAG), a novel paradigm that enhances image generation by autoregressively incorporating knearest neighbor retrievals at the p...",
+      "why_it_matters": "Recent work relevant to retrieval-augmented generation.",
+      "url": "https://arxiv.org/abs/2506.06962"
+    },
+    {
+      "id": "2402.12317v2",
+      "title": "EVOR: Evolving Retrieval for Code Generation",
+      "authors": [
+        "Hongjin Su",
+        "Shuyang Jiang",
+        "Yuhang Lai",
+        "Haoyuan Wu"
+      ],
+      "tldr": "Recently the retrieval-augmented generation (RAG) has been successfully applied in code generation. However, existing pipelines for retrieval-augmented code generation (RACG) emplo...",
+      "why_it_matters": "Recent work relevant to retrieval-augmented generation.",
+      "url": "https://arxiv.org/abs/2402.12317"
+    },
+    {
+      "id": "2411.18583v1",
+      "title": "Automated Literature Review Using NLP Techniques and LLM-Based Retrieval-Augmented Generation",
+      "authors": [
+        "Nurshat Fateh Ali",
+        "Md. Mahdi Mohtasim",
+        "Shakil Mosharrof",
+        "T. Gopi Krishna"
+      ],
+      "tldr": "This research presents and compares multiple approaches to automate the generation of literature reviews using several Natural Language Processing (NLP) techniques and retrieval-au...",
+      "why_it_matters": "Recent work relevant to retrieval-augmented generation.",
+      "url": "https://arxiv.org/abs/2411.18583"
+    },
+    {
+      "id": "2502.00306v2",
+      "title": "Riddle Me This! Stealthy Membership Inference for Retrieval-Augmented Generation",
+      "authors": [
+        "Ali Naseh",
+        "Yuefeng Peng",
+        "Anshuman Suri",
+        "Harsh Chaudhari"
+      ],
+      "tldr": "Retrieval-Augmented Generation (RAG) enables Large Language Models (LLMs) to generate grounded responses by leveraging external knowledge databases without altering model parameter...",
+      "why_it_matters": "Recent work relevant to retrieval-augmented generation.",
+      "url": "https://arxiv.org/abs/2502.00306"
+    },
+    {
+      "id": "2605.12335v1",
+      "title": "EHR-RAGp: Retrieval-Augmented Prototype-Guided Foundation Model for Electronic Health Records",
+      "authors": [
+        "Saeed Shurrab",
+        "Mariam Al-Omari",
+        "Dana El Samad",
+        "Farah E. Shamout"
+      ],
+      "tldr": "Electronic Health Records (EHR) contain rich longitudinal patient information and are widely used in predictive modeling applications. However, effectively leveraging historical da...",
+      "why_it_matters": "Recent work relevant to retrieval-augmented generation.",
+      "url": "https://arxiv.org/abs/2605.12335"
+    }
+  ],
+  "why_this_matters": "Stub-mode digest of 5 arXiv results for 'retrieval-augmented generation'. Set llm.provider to gemini/anthropic/openai with a key for real summaries."
+}
